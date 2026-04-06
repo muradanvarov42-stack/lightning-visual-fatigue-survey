@@ -1,0 +1,252 @@
+[
+  {
+    "q": "How would you describe the brightness level in your usual reading area?",
+    "opts": [
+      ["Very comfortable", 0],
+      ["Comfortable", 1],
+      ["Acceptable", 2],
+      ["Uncomfortable", 3],
+      ["Very uncomfortable", 4]
+    ]
+  },
+  {
+    "q": "How often do you read under flickering or unstable light sources?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How evenly distributed is the light across your reading surface?",
+    "opts": [
+      ["Very evenly", 0],
+      ["Mostly even", 1],
+      ["Somewhat uneven", 2],
+      ["Quite uneven", 3],
+      ["Very uneven", 4]
+    ]
+  },
+  {
+    "q": "How frequently do you adjust your lamp or screen brightness while reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Constantly", 4]
+    ]
+  },
+  {
+    "q": "How satisfied are you with the colour temperature of your reading light?",
+    "opts": [
+      ["Very satisfied", 0],
+      ["Satisfied", 1],
+      ["Neutral", 2],
+      ["Dissatisfied", 3],
+      ["Very dissatisfied", 4]
+    ]
+  },
+  {
+    "q": "How quickly do your eyes feel tired when reading under your current lighting?",
+    "opts": [
+      ["After several hours", 0],
+      ["After one to two hours", 1],
+      ["After thirty to sixty minutes", 2],
+      ["Within thirty minutes", 3],
+      ["Almost immediately", 4]
+    ]
+  },
+  {
+    "q": "How often do you experience dryness or burning in your eyes during reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How frequently do you notice blurred vision after a reading session?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How often do you feel the need to rub your eyes while reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Constantly", 4]
+    ]
+  },
+  {
+    "q": "How would you rate the sensitivity of your eyes to bright light after reading?",
+    "opts": [
+      ["No sensitivity", 0],
+      ["Mild", 1],
+      ["Moderate", 2],
+      ["High", 3],
+      ["Severe", 4]
+    ]
+  },
+  {
+    "q": "How often do you get headaches during or after reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How frequently do you experience neck or shoulder tension while reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How often do you feel general fatigue after a reading session?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How would you rate the discomfort you feel when switching between different light levels?",
+    "opts": [
+      ["None", 0],
+      ["Mild", 1],
+      ["Moderate", 2],
+      ["Significant", 3],
+      ["Severe", 4]
+    ]
+  },
+  {
+    "q": "How often do you experience watery eyes while reading under artificial light?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How often do you take breaks to rest your eyes during reading?",
+    "opts": [
+      ["Always", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "q": "How many hours per day do you typically read under artificial lighting?",
+    "opts": [
+      ["Less than one hour", 0],
+      ["One to two hours", 1],
+      ["Two to four hours", 2],
+      ["Four to six hours", 3],
+      ["More than six hours", 4]
+    ]
+  },
+  {
+    "q": "How frequently do you read in dimly lit environments?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How often do you use a dedicated reading lamp instead of overhead lighting?",
+    "opts": [
+      ["Always", 0],
+      ["Often", 1],
+      ["Sometimes", 2],
+      ["Rarely", 3],
+      ["Never", 4]
+    ]
+  },
+  {
+    "q": "How would you rate your awareness of proper lighting ergonomics for reading?",
+    "opts": [
+      ["Excellent", 0],
+      ["Good", 1],
+      ["Fair", 2],
+      ["Poor", 3],
+      ["Very poor", 4]
+    ]
+  },
+  {
+    "q": "How often does poor lighting affect your motivation to continue reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How frustrated do you feel when you cannot find adequate lighting for study?",
+    "opts": [
+      ["Not at all", 0],
+      ["Slightly", 1],
+      ["Moderately", 2],
+      ["Very frustrated", 3],
+      ["Extremely frustrated", 4]
+    ]
+  },
+  {
+    "q": "How often does visual discomfort make you anxious about your academic progress?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  },
+  {
+    "q": "How confident are you that your current lighting setup supports long reading sessions?",
+    "opts": [
+      ["Very confident", 0],
+      ["Confident", 1],
+      ["Neutral", 2],
+      ["Unconfident", 3],
+      ["Very unconfident", 4]
+    ]
+  },
+  {
+    "q": "How often do you feel mentally drained specifically because of visual fatigue from reading?",
+    "opts": [
+      ["Never", 0],
+      ["Rarely", 1],
+      ["Sometimes", 2],
+      ["Often", 3],
+      ["Always", 4]
+    ]
+  }
+]
